@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Reusable capability brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "exception register",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "tradeoffs",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "product handoff.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-field-to-product",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

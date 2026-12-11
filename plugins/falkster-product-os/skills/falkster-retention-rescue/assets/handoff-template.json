@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Stage-by-stage handoff ledger",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "Evidence-linked decisions and approval/check status",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "Completed and blocked work",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "Next owner and outcome review",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-retention-rescue",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

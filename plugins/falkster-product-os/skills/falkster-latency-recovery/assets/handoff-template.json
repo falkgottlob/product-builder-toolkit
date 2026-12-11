@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Latency state matrix",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "recovery contract",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "interaction copy",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "test scenarios.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-latency-recovery",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

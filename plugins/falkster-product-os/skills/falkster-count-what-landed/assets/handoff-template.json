@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Outcome scorecard",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "cohort funnel",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "attribution limits",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "recommendation",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "follow-up.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-count-what-landed",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Refusal taxonomy",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "copy patterns",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "handoff contract",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "recovery tests.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-refusal-and-handoff",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

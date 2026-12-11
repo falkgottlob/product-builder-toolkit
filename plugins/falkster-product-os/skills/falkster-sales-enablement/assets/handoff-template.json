@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Enablement guide",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "demo script",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "objection matrix",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "claim guardrails and evals.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-sales-enablement",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

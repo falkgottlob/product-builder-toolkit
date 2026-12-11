@@ -1,0 +1,20 @@
+{
+  "name": "falkster",
+  "interface": {
+    "displayName": "Falkster Product OS"
+  },
+  "plugins": [
+    {
+      "name": "falkster-product-os",
+      "source": {
+        "source": "local",
+        "path": "./plugins/falkster-product-os"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

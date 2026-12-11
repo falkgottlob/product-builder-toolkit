@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Commitment ledger",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "ambiguity and risk flags",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "proposed clarifications",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "internal owners.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-customer-commitment",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

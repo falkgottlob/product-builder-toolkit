@@ -8,6 +8,10 @@ These are the documents I use to run product. Copy them, change them, and tell m
 
 If one of these saves you an afternoon, star the repo. It's how other builders find it. New templates ship with the posts on falkster.com, and [the weekly newsletter](https://falkster.com/newsletter) lists them every Monday.
 
+## Falkster Product OS Skills
+
+Installable skills and cross-role workflows. [Browse the library](https://falkster.com/skills) · [Install](https://falkster.com/skills/install) · [Source and role index](plugins/falkster-product-os/README.md).
+
 ## What is in here
 
 | Folder | What | Count |

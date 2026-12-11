@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Metric brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "segment diagnosis",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "hypotheses and actions",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "monitoring plan.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-kpi-watchdog",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

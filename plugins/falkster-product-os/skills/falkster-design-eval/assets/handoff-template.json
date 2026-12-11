@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Dataset plan",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "anchored rubric",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "calibration cases",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "scoring protocol",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "release recommendation.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-design-eval",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

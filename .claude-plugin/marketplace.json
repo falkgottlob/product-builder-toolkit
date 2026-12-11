@@ -1,0 +1,14 @@
+{
+  "name": "falkster",
+  "owner": {
+    "name": "Falkster"
+  },
+  "description": "Evidence-to-outcome skills and cross-role workflows for AI-native product teams.",
+  "plugins": [
+    {
+      "name": "falkster-product-os",
+      "description": "Evidence-to-outcome skills and cross-role workflows for AI-native product teams.",
+      "source": "./plugins/falkster-product-os"
+    }
+  ]
+}

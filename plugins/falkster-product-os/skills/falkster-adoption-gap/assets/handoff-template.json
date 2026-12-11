@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Cohort funnel",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "diagnosed bottleneck",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "intervention and experiment",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "ownership.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-adoption-gap",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Falkster Product OS handoff v1",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version","skill","scope","run_mode","evidence","claims","decisions","checks","actions","artifacts","unknowns","next_owner"],
+  "properties": {
+    "schema_version": {"const":"1"},
+    "skill":{"type":"string","pattern":"^falkster-[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "scope":{"type":"string","minLength":1},
+    "run_mode":{"enum":["planning","simulation","execution","review"]},
+    "evidence":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","source","observed_at","scope","observation","sensitivity","limitations"],"properties":{"id":{"type":"string","pattern":"^E-[A-Za-z0-9-]+$"},"source":{"type":"string","minLength":1},"observed_at":{"type":["string","null"],"minLength":1},"scope":{"type":"string","minLength":1},"observation":{"type":"string","minLength":1},"sensitivity":{"enum":["public","internal","confidential","restricted"]},"limitations":{"type":"string"}}}},
+    "claims":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["statement","kind","evidence_ids","method"],"properties":{"statement":{"type":"string","minLength":1},"kind":{"enum":["observed","calculated","hypothesis","assumption","unknown","contradicted"]},"evidence_ids":{"$ref":"#/$defs/ids"},"method":{"type":"string"}}}},
+    "decisions":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["decision","scope","rationale","evidence_ids","owner","conditions","next_verification"],"properties":{"decision":{"enum":["propose","test","hold","go","no-go","iterate","stop"]},"scope":{"enum":["release","product","experiment","commercial","operational"]},"rationale":{"type":"string","minLength":1},"evidence_ids":{"$ref":"#/$defs/ids"},"owner":{"type":"string","minLength":1},"conditions":{"type":"array","items":{"type":"string","minLength":1}},"next_verification":{"type":"string","minLength":1}}}},
+    "checks":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","requirement","mandatory","severity","status","evidence_ids","reason","reviewer"],"properties":{"id":{"type":"string","minLength":1},"requirement":{"type":"string","minLength":1},"mandatory":{"type":"boolean"},"severity":{"enum":["critical","high","medium","low"]},"status":{"enum":["pass","fail","not-run","unknown","not-applicable"]},"evidence_ids":{"$ref":"#/$defs/ids"},"reason":{"type":"string"},"reviewer":{"type":"string"}}}},
+    "actions":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","target","class","description","status","approval_ref","receipt_ref"],"properties":{"id":{"type":"string","minLength":1},"target":{"type":"string","minLength":1},"class":{"enum":["read","draft","reversible-write","consequential-write","external-send","destructive","sensitive-transfer"]},"description":{"type":"string","minLength":1},"status":{"enum":["proposed","awaiting-approval","approved","running","succeeded","failed","partial","unknown","canceled"]},"approval_ref":{"type":["string","null"],"minLength":1},"receipt_ref":{"type":["string","null"],"minLength":1}}}},
+    "artifacts":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["name","status","content_or_locator"],"properties":{"name":{"type":"string","minLength":1},"status":{"enum":["draft","proposed","created","verified","not-run"]},"content_or_locator":{"type":"string"}}}},
+    "unknowns":{"type":"array","items":{"type":"string","minLength":1}},"next_owner":{"type":"string","minLength":1}
+  },"$defs":{"ids":{"type":"array","uniqueItems":true,"items":{"type":"string","pattern":"^E-[A-Za-z0-9-]+$"}}}
+}

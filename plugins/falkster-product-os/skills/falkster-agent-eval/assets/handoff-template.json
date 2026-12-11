@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Eval case set",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "scoring rubric",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "hard gates",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "execution protocol",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "baseline/candidate report.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-agent-eval",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Executive narrative",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "scoreboard",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "bets and risks",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "decisions requested",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "evidence appendix.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-board-narrative",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

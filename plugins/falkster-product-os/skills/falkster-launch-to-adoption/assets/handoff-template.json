@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Launch plan",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "assets brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "readiness and cohort scorecard",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "follow-up.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-launch-to-adoption",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

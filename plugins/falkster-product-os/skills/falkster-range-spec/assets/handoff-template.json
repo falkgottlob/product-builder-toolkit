@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Range specification",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "behavior matrix",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "examples",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "eval mapping",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "hard-failure rules.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-range-spec",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

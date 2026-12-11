@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Technical discovery record",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "feasibility matrix",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "spike plan",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "scope risks.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-technical-discovery",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

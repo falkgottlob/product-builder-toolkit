@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "State machine",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "action policy",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "UI behavior",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "approval and recovery tests.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-interaction-contract",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

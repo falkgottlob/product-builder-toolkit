@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Operating-model diagnosis",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "evidence matrix",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "prioritized interventions",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "measurable transformation plan.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-product-audit",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

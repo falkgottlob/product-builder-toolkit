@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "description": "Evidence-to-outcome skills and cross-role workflows for AI-native product teams.",
+  "name": "falkster-product-os",
+  "version": "1.0.0"
+}

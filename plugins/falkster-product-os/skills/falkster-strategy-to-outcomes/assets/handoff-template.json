@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Strategy memo",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "outcome tree",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "bets and non-goals",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "review and kill criteria.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-strategy-to-outcomes",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

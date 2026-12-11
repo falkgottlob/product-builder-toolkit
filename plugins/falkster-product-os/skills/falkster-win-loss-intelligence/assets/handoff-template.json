@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Reason taxonomy",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "cohort analysis",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "evidence-backed actions",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "research gaps.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-win-loss-intelligence",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

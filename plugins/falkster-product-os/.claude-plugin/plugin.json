@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Falkster"
+  },
+  "description": "Evidence-to-outcome skills and cross-role workflows for AI-native product teams.",
+  "homepage": "https://falkster.com",
+  "name": "falkster-product-os",
+  "repository": "https://github.com/falkgottlob/product-builder-toolkit",
+  "version": "1.0.0"
+}

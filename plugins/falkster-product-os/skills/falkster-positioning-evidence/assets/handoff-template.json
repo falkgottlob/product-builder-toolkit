@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Positioning brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "message hierarchy",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "claim ledger",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "test plan.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-positioning-evidence",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

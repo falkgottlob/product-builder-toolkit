@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Decision record",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "assumptions table",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "failure modes",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "falsification plan",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "conditional recommendation.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-red-team-decision",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

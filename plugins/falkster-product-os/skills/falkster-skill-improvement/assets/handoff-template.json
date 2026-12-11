@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Improvement brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "eval additions",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "patch and changelog",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "release recommendation.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-skill-improvement",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

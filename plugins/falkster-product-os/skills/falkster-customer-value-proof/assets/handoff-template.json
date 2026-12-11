@@ -1,0 +1,37 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Customer value scorecard",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "evidence ledger",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "adoption barriers",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "next outcome review.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-customer-value-proof",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "actions": [],
+  "artifacts": [
+    {
+      "content_or_locator": "",
+      "name": "Incident brief",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "timeline",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "hypothesis and evidence table",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "containment/recovery plan",
+      "status": "proposed"
+    },
+    {
+      "content_or_locator": "",
+      "name": "follow-ups.",
+      "status": "proposed"
+    }
+  ],
+  "checks": [],
+  "claims": [],
+  "decisions": [],
+  "evidence": [],
+  "next_owner": "unassigned",
+  "run_mode": "planning",
+  "schema_version": "1",
+  "scope": "Replace with the actual authorized scope and version",
+  "skill": "falkster-incident-triage",
+  "unknowns": [
+    "No evidence has been supplied yet; replace or remove after verification."
+  ]
+}
