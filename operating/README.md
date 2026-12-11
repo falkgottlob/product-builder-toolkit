@@ -1,6 +1,6 @@
 # Operating templates (66)
 
-Briefs, evals, memos, board decks, and the weekly rituals.
+Briefs, AI tests, memos, board decks, and weekly reviews.
 
 Each file is the whole template. "page" opens the same template on falkster.com, with the post it came from.
 

@@ -1,6 +1,6 @@
 # Career and leadership (18)
 
-Job ladders, first-90-day kits, and the CPO playbook.
+Job descriptions, first 90 days, and guides for product leaders.
 
 Each file is the whole template. "page" opens the same template on falkster.com, with the post it came from.
 

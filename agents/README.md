@@ -1,6 +1,6 @@
 # Agent blueprints (28)
 
-Complete prompts for the agents that run the PM operating system. Paste one into Claude, ChatGPT, or your own agent runner and point it at your data.
+Prompts for call notes, launch checks, and weekly reports in ChatGPT or Claude.
 
 Each file is the whole template. "page" opens the same template on falkster.com, with the post it came from.
 

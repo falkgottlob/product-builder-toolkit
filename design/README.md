@@ -1,6 +1,6 @@
 # Design templates (27)
 
-The working documents behind the Design Operating Model: specs for behavior, not screens.
+Check how a feature handles mistakes, slow replies, and undo requests.
 
 Each file is the whole template. "page" opens the same template on falkster.com, with the post it came from.
 
